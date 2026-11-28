@@ -1,0 +1,19 @@
+# Rocq build artefacts
+*.vo
+*.vok
+*.vos
+*.glob
+.*.aux
+.lia.cache
+.nia.cache
+CoqMakefile
+CoqMakefile.conf
+.CoqMakefile.d
+.Makefile.coq.d
+
+# not for publication: scanned/copyrighted sources, downloaded papers, raw API dumps, local helper scripts
+mw-src/
+lit/pdfs/
+lit/*.json
+lit/hits.txt
+mw-scripts/
